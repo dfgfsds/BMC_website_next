@@ -121,20 +121,20 @@ export default function HeroSection({ banners: initialBanners }: { banners?: any
   if (slides.length === 0) return null;
 
   return (
-    <div className="relative h-[80vh] md:h-[80vh] overflow-hidden w-full">
+    <div className="relative w-full aspect-[3/5] md:aspect-[1600/550] overflow-hidden md:rounded-lg">
       {/* Slider Wrapper */}
       <div className="relative w-full h-full">
         {/* Slides */}
         {slides.map((slide: any, index: number) => (
           <div
             key={slide.id}
-            className={`${index === currentIndex ? 'relative opacity-100 z-10' : 'absolute opacity-0 pointer-events-none'} inset-0 transition-opacity duration-500 cursor-pointer w-full h-full`}
+            className={`${index === currentIndex ? 'opacity-100 z-10' : 'opacity-0 pointer-events-none'} absolute inset-0 transition-opacity duration-500 cursor-pointer w-full h-full`}
             onClick={() => handleBannerClick(slide)}
           >
             <picture className="w-full h-full block">
-              <source media="(max-width: 768px)" srcSet={slide.mobile_url} />
+              <source media="(max-width: 767px)" srcSet={slide.mobile_url} />
               <img
-                className={`w-full h-full object-cover transition-transform duration-600 md:rounded-lg ${index === currentIndex ? 'scale-105' : 'scale-100'}`}
+                className="w-full h-full object-contain md:rounded-lg"
                 src={slide.desktop_url}
                 alt={slide.title || 'banner'}
                 fetchPriority={index === 0 ? 'high' : 'low'}
