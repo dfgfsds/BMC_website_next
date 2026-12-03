@@ -1,7 +1,41 @@
 'use client';
 import { useState } from 'react';
-import Link from 'next/link';
 import { HiPlusSm, HiMinusSm } from 'react-icons/hi';
+
+interface FaqItem {
+    question: string;
+    answer: string;
+    bullets?: string[];
+    closing?: string;
+    schemaText?: string;
+}
+
+const faqs: FaqItem[] = [
+    {
+        question: 'Where is Brilliant Memory Computers located in Chennai?',
+        answer: 'Brilliant Memory Computers (BMC) is located at Shop No 2, GF 1/L, Blackers Road, Gaiety Palace, Anna Salai, Chennai – 600002, Tamil Nadu, India. The store is near Casino Theatre and next to Ola Electric Store, making it a convenient location for customers looking for computers, laptops and accessories in Chennai.',
+    },
+    {
+        question: 'Which is a reliable computer and laptop shop near Casino Theatre, Chennai?',
+        answer: 'Brilliant Memory Computers is a computer and laptop store located at Gaiety Palace, Blackers Road, Anna Salai, near Casino Theatre. BMC offers brand-new laptops, refurbished computers, gaming PCs, custom-built desktops and computer accessories.',
+    },
+    {
+        question: 'Where can I buy new and refurbished laptops in Chennai?',
+        answer: 'Brilliant Memory Computers offers brand-new and quality-checked refurbished laptops for students, professionals, businesses and everyday users. Customers can explore different laptop options based on their requirements and budget at its Anna Salai store.',
+    },
+    {
+        question: 'Where can I get a custom gaming PC build in Chennai?',
+        answer: 'Brilliant Memory Computers provides custom gaming PC builds in Chennai with configurations based on gaming preferences, performance requirements and budget. Customers can also get guidance on processors, graphics cards, RAM, storage and other PC components.',
+    },
+    {
+        question: 'Where can I find a computer and laptop wholesale dealer in Chennai?',
+        answer: 'Brilliant Memory Computers offers computer and laptop wholesale solutions for individual and business requirements. Its product range includes laptops, desktop computers, refurbished systems, PC components and computer accessories.',
+    },
+    {
+        question: 'Where can I buy computer accessories and PC components in Chennai?',
+        answer: 'You can explore computer accessories and PC components at Brilliant Memory Computers, including keyboards, mice, monitors, SSDs, RAM, graphics cards, laptop chargers, cables and gaming accessories. Visit its Anna Salai store near Casino Theatre to explore available products.',
+    },
+];
 
 export default function FaqSection() {
     const [activeIndex, setActiveIndex] = useState<number | null>(0);
@@ -9,60 +43,18 @@ export default function FaqSection() {
     const toggle = (index: number) => {
         setActiveIndex(activeIndex === index ? null : index);
     };
+
     const schemaData = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "@id": "https://www.brilliantmemorycomputers.in/#faq",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Why Choose Brilliant Memory Computers as the Best Computer Shop in Chennai?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Brilliant Memory Computers offers brand-new laptops, custom-built PCs, gaming computers, and certified refurbished laptops at competitive prices. Customers looking for the best computer shop in Chennai can explore suitable options with expert guidance, genuine products, warranty support, and after-sales assistance. BMC helps individuals and businesses find computer solutions that match their needs and budgets."
-                }
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
             },
-            {
-                "@type": "Question",
-                "name": "Where Is the Most Reliable Computer Shop in Chennai for Laptops and PCs?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Brilliant Memory Computers is a trusted computer shop in Chennai, offering laptops, desktops, gaming PCs, and computer accessories. With expert guidance and budget-friendly options, we help students, professionals, gamers, and businesses choose the right systems for their needs."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do you sell refurbished laptops in Chennai with warranty?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes. We offer refurbished laptops in Chennai with warranty coverage, along with refurbished computers that undergo thorough testing and performance optimisation. These affordable devices suit students, office users, and work-from-home professionals looking for reliable computers for everyday tasks."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Do You Provide Custom PC Builds in Chennai?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Yes, Brilliant Memory Computers specializes in custom PC builds in Chennai for gaming, content creation, and professional work. Our expert PC builders help you select suitable processors, graphics cards, cooling systems, and RGB components to create a high-performance PC that matches your requirements and budget."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Why Should I Choose BMC Over Other Computer Shops in Chennai?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Brilliant Memory Computers stands out among computer shops in Chennai through its product quality, competitive pricing, and customer-focused service.Genuine, brand-new computer products, Competitive prices across Chennai, Expert technical guidance, Custom PC build specialists, Fast delivery and prompt service, Warranty and after-sales support. We help customers choose reliable computer products that match their needs and budget, with a focus on performance and long-term value."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Can I Build a Gaming PC at Brilliant Memory Computers?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Definitely! Brilliant Memory Computers specializes in gaming PC builds in Chennai, offering high-refresh-rate gaming laptops, powerful gaming desktops, liquid-cooled systems, and high-end GPU configurations for smooth gameplay and streaming. Our team helps you choose a setup that suits your gaming preferences and budget."
-                }
-            }
-        ]
+        })),
     };
 
     return (
@@ -75,115 +67,73 @@ export default function FaqSection() {
                 {/* Heading */}
                 <div className="mb-16 text-center">
                     <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
-                        Frequently Asked Questions (FAQs)
+                        Frequently Asked Questions
                     </h2>
                     <p className="text-gray-600 mt-3">
                         Everything you need to know about <b>Brilliant Memory Computers</b>
                     </p>
                 </div>
 
-                <div className="space-y-6">
-
-                    {/* FAQ 1 */}
-                    <div className={`border rounded-xl p-5 bg-white shadow-sm ${activeIndex === 0 ? 'border-blue-700 bg-slate-50' : ''}`}>
-                        <button onClick={() => toggle(0)} className="w-full flex justify-between text-left">
-                            <h5 className={`text-lg font-semibold ${activeIndex === 0 ? 'text-blue-700' : 'text-gray-900'}`}>
-                                Why Choose Brilliant Memory Computers as the Best Computer Shop in Chennai?
-                            </h5>
-                            {activeIndex === 0 ? <HiMinusSm className="text-2xl text-blue-700" /> : <HiPlusSm className="text-2xl" />}
-                        </button>
-                        {activeIndex === 0 && (
-                            <p className="mt-3 text-gray-700 leading-relaxed">
-                                Brilliant Memory Computers offers brand-new laptops, custom-built PCs, gaming computers, and certified refurbished laptops at competitive prices. Customers looking for the best computer shop in Chennai can explore suitable options with expert guidance, genuine products, warranty support, and after-sales assistance. BMC helps individuals and businesses find computer solutions that match their needs and budgets.
-                            </p>
-                        )}
-                    </div>
-
-                    {/* FAQ 2 */}
-                    <div className={`border rounded-xl p-5 bg-white shadow-sm ${activeIndex === 1 ? 'border-blue-700 bg-slate-50' : ''}`}>
-                        <button onClick={() => toggle(1)} className="w-full flex justify-between text-left">
-                            <h5 className={`text-lg font-semibold ${activeIndex === 1 ? 'text-blue-700' : 'text-gray-900'}`}>
-                                Where Is the Most Reliable Computer Shop in Chennai for Laptops and PCs?
-                            </h5>
-                            {activeIndex === 1 ? <HiMinusSm className="text-2xl text-blue-700" /> : <HiPlusSm className="text-2xl" />}
-                        </button>
-                        {activeIndex === 1 && (
-                            <p className="mt-3 text-gray-700 leading-relaxed">
-                                Brilliant Memory Computers is a trusted computer shop in Chennai, offering laptops, desktops, gaming PCs, and computer accessories. With expert guidance and budget-friendly options, we help students, professionals, gamers, and businesses choose the right systems for their needs.
-                            </p>
-                        )}
-                    </div>
-
-                    {/* FAQ 3 */}
-                    <div className={`border rounded-xl p-5 bg-white shadow-sm ${activeIndex === 2 ? 'border-blue-700 bg-slate-50' : ''}`}>
-                        <button onClick={() => toggle(2)} className="w-full flex justify-between text-left">
-                            <h5 className={`text-lg font-semibold ${activeIndex === 2 ? 'text-blue-700' : 'text-gray-900'}`}>
-                                Do you sell refurbished laptops in Chennai with warranty?
-                            </h5>
-                            {activeIndex === 2 ? <HiMinusSm className="text-2xl text-blue-700" /> : <HiPlusSm className="text-2xl" />}
-                        </button>
-                        {activeIndex === 2 && (
-                            <p className="mt-3 text-gray-700 leading-relaxed">
-                                Yes. We offer refurbished laptops in Chennai with warranty coverage, along with refurbished computers that undergo thorough testing and performance optimisation. These affordable devices suit students, office users, and work-from-home professionals looking for reliable computers for everyday tasks.
-                            </p>
-                        )}
-                    </div>
-
-                    {/* FAQ 4 */}
-                    <div className={`border rounded-xl p-5 bg-white shadow-sm ${activeIndex === 3 ? 'border-blue-700 bg-slate-50' : ''}`}>
-                        <button onClick={() => toggle(3)} className="w-full flex justify-between text-left">
-                            <h5 className={`text-lg font-semibold ${activeIndex === 3 ? 'text-blue-700' : 'text-gray-900'}`}>
-                                Do You Provide Custom PC Builds in Chennai?
-                            </h5>
-                            {activeIndex === 3 ? <HiMinusSm className="text-2xl text-blue-700" /> : <HiPlusSm className="text-2xl" />}
-                        </button>
-                        {activeIndex === 3 && (
-                            <p className="mt-3 text-gray-700 leading-relaxed">
-                                Yes, Brilliant Memory Computers specializes in custom PC builds in Chennai for gaming, content creation, and professional work. Our expert PC builders help you select suitable processors, graphics cards, cooling systems, and RGB components to create a high-performance PC that matches your requirements and budget.
-                            </p>
-                        )}
-                    </div>
-
-                    {/* FAQ 5 */}
-                    <div className={`border rounded-xl p-5 bg-white shadow-sm ${activeIndex === 4 ? 'border-blue-700 bg-slate-50' : ''}`}>
-                        <button onClick={() => toggle(4)} className="w-full flex justify-between text-left">
-                            <h5 className={`text-lg font-semibold ${activeIndex === 4 ? 'text-blue-700' : 'text-gray-900'}`}>
-                                Why Should I Choose BMC Over Other Computer Shops in Chennai?
-                            </h5>
-                            {activeIndex === 4 ? <HiMinusSm className="text-2xl text-blue-700" /> : <HiPlusSm className="text-2xl" />}
-                        </button>
-                        {activeIndex === 4 && (
-                            <div className="mt-3 text-gray-700 space-y-2 leading-relaxed">
-                                <p>Brilliant Memory Computers stands out among computer shops in Chennai through its product quality, competitive pricing, and customer-focused service.</p>
-                                <ul className="list-disc pl-5 space-y-1">
-                                    <li>Genuine, brand-new computer products</li>
-                                    <li>Competitive prices across Chennai</li>
-                                    <li>Expert technical guidance</li>
-                                    <li>Custom PC build specialists</li>
-                                    <li>Fast delivery and prompt service</li>
-                                    <li>Warranty and after-sales support</li>
-                                </ul>
-                                <p>We help customers choose reliable computer products that match their needs and budget, with a focus on performance and long-term value.</p>
+                <div className="space-y-4">
+                    {faqs.map((faq, index) => {
+                        const isOpen = activeIndex === index;
+                        return (
+                            <div
+                                key={index}
+                                className={`border rounded-xl p-5 shadow-sm transition-colors duration-300 ${
+                                    isOpen ? 'border-blue-700 bg-slate-50' : 'border-gray-200 bg-white hover:border-blue-200'
+                                }`}
+                            >
+                                <button
+                                    onClick={() => toggle(index)}
+                                    className="w-full flex justify-between items-center gap-4 text-left cursor-pointer"
+                                    aria-expanded={isOpen}
+                                >
+                                    <h5
+                                        className={`text-lg font-semibold transition-colors duration-300 ${
+                                            isOpen ? 'text-blue-700' : 'text-gray-900'
+                                        }`}
+                                    >
+                                        {faq.question}
+                                    </h5>
+                                    <span
+                                        className={`shrink-0 transition-transform duration-300 ${
+                                            isOpen ? 'rotate-180 text-blue-700' : 'rotate-0 text-gray-700'
+                                        }`}
+                                    >
+                                        {isOpen ? (
+                                            <HiMinusSm className="text-2xl" />
+                                        ) : (
+                                            <HiPlusSm className="text-2xl" />
+                                        )}
+                                    </span>
+                                </button>
+                                <div
+                                    className={`grid transition-all duration-300 ease-in-out ${
+                                        isOpen ? 'grid-rows-[1fr] opacity-100 mt-3' : 'grid-rows-[0fr] opacity-0 mt-0'
+                                    }`}
+                                >
+                                    <div className="overflow-hidden">
+                                        {faq.bullets ? (
+                                            <div className="text-gray-700 space-y-2 leading-relaxed">
+                                                <p>{faq.answer}</p>
+                                                <ul className="list-disc pl-5 space-y-1">
+                                                    {faq.bullets.map((item, bIdx) => (
+                                                        <li key={bIdx}>{item}</li>
+                                                    ))}
+                                                </ul>
+                                                {faq.closing && <p>{faq.closing}</p>}
+                                            </div>
+                                        ) : (
+                                            <p className="text-gray-700 leading-relaxed">
+                                                {faq.answer}
+                                            </p>
+                                        )}
+                                    </div>
+                                </div>
                             </div>
-                        )}
-                    </div>
-
-                    {/* FAQ 6 */}
-                    <div className={`border rounded-xl p-5 bg-white shadow-sm ${activeIndex === 5 ? 'border-blue-700 bg-slate-50' : ''}`}>
-                        <button onClick={() => toggle(5)} className="w-full flex justify-between text-left">
-                            <h5 className={`text-lg font-semibold ${activeIndex === 5 ? 'text-blue-700' : 'text-gray-900'}`}>
-                                Can I Build a Gaming PC at Brilliant Memory Computers?
-                            </h5>
-                            {activeIndex === 5 ? <HiMinusSm className="text-2xl text-blue-700" /> : <HiPlusSm className="text-2xl" />}
-                        </button>
-                        {activeIndex === 5 && (
-                            <p className="mt-3 text-gray-700 leading-relaxed">
-                                Definitely! Brilliant Memory Computers specializes in gaming PC builds in Chennai, offering high-refresh-rate gaming laptops, powerful gaming desktops, liquid-cooled systems, and high-end GPU configurations for smooth gameplay and streaming. Our team helps you choose a setup that suits your gaming preferences and budget.
-                            </p>
-                        )}
-                    </div>
-
-
+                        );
+                    })}
                 </div>
             </div>
         </section>
