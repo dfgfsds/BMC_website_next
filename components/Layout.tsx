@@ -61,7 +61,7 @@ export default function Layout({ children }: LayoutProps) {
                                             <Header />
                                             <Navbar />
                                         </div>
-                                        <main className="pt-[130px]">
+                                        <main className="pt-[130px] md:pt-[145px]">
                                             {children}
                                         </main>
                                         <BottomNavBar />
