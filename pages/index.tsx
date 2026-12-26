@@ -16,7 +16,6 @@ import mobileBanner1 from "../public/img/bmc-moblie-banner-1.webp";
 import mobileBanner2 from "../public/img/bmc-moblie-banner-2.webp";
 import mobileBanner3 from "../public/img/bmc-moblie-banner-3.webp";
 import mobileBanner4 from "../public/img/bmc-moblie-banner-4.jpeg";
-import { Sparkles } from "lucide-react";
 
 
 export default function Home({ banners }: { banners: any[] }) {
@@ -24,51 +23,47 @@ export default function Home({ banners }: { banners: any[] }) {
   return (
     <>
       <Head>
-        <title>Best Computer Shop in Chennai for Laptops &amp; PCs | BMC</title>
+        <title>Computer Shop in Chennai | Wholesale &amp; Retail – BMC</title>
         <meta
           name="description"
-          content="Best computer shop in Chennai for new & refurbished laptops, gaming computers and accessories. Shop quality products at affordable prices."
+          content="Explore laptops, desktops, refurbished computers and custom PCs at BMC, a computer shop in Chennai for retail buyers, businesses and bulk orders."
         />
         <meta
           name="keywords"
-          content="best computer shop in Chennai, computer shop Chennai, Chennai computer shop, computer wholesale shop, computer wholesale shop in Chennai, computer store Chennai, laptop shop in Chennai, refurbished laptops in Chennai, refurbished laptops and computer store, gaming PC build in Chennai, custom PC builds Chennai, PC builders in Chennai, gaming computer shop Chennai, computer accessories shop in Chennai, laptop and desktop store Chennai"
+          content="computer shop in Chennai, computer store Chennai, laptop shop Chennai, laptop showroom Chennai, PC shop Chennai, desktop computer dealers in Chennai, wholesale computer dealers in Chennai, computer wholesale supplier Chennai, laptop wholesale dealers Chennai, refurbished laptops Chennai, custom PC build Chennai, gaming PC Chennai, computer accessories Chennai, bulk laptop suppliers Chennai, retail computer sales Chennai"
         />
 
         {/* Canonical Tag */}
         <link rel="canonical" href="https://www.brilliantmemorycomputers.in/" />
 
-        {/* Robots & AEO Tags */}
+        {/* Robots Tag */}
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-        <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-        <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-        <meta name="author" content="Brilliant Memory Computers" />
-        <meta name="application-name" content="Brilliant Memory Computers" />
 
         {/* OG Tags */}
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_IN" />
         <meta property="og:site_name" content="Brilliant Memory Computers" />
-        <meta property="og:title" content="Best Computer Shop in Chennai for Laptops & PCs | BMC" />
+        <meta property="og:title" content="Computer Shop in Chennai | Wholesale & Retail – BMC" />
         <meta
           property="og:description"
-          content="Best computer shop in Chennai for new & refurbished laptops, gaming computers and accessories. Shop quality products at affordable prices."
+          content="Explore laptops, desktops, refurbished computers and custom PCs at BMC, a computer shop in Chennai for retail buyers, businesses and bulk orders."
         />
         <meta property="og:url" content="https://www.brilliantmemorycomputers.in/" />
-        <meta property="og:image" content="https://www.brilliantmemorycomputers.in/img/bmc-banner-1.webp" />
-        <meta property="og:image:alt" content="Brilliant Memory Computers - Laptop, Gaming PC and Computer Store in Chennai" />
+        <meta property="og:image" content="https://www.brilliantmemorycomputers.in/office_pc_bundle_ai.png" />
+        <meta property="og:image:alt" content="Computer Shop in Chennai | Wholesale & Retail" />
 
         {/* TWITTER Tags */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Best Computer Shop in Chennai for Laptops & PCs | BMC" />
+        <meta name="twitter:title" content="Computer Shop in Chennai | Wholesale & Retail – BMC" />
         <meta
           name="twitter:description"
-          content="Best computer shop in Chennai for new & refurbished laptops, gaming computers and accessories. Shop quality products at affordable prices."
+          content="Explore laptops, desktops, refurbished computers and custom PCs at BMC, a computer shop in Chennai for retail buyers, businesses and bulk orders."
         />
-        <meta name="twitter:image" content="https://www.brilliantmemorycomputers.in/img/bmc-banner-1.webp" />
-        <meta name="twitter:image:alt" content="Brilliant Memory Computers - Laptop, Gaming PC and Computer Store in Chennai" />
+        <meta name="twitter:image" content="https://www.brilliantmemorycomputers.in/office_pc_bundle_ai.png" />
+        <meta name="twitter:image:alt" content="Computer Shop in Chennai | Wholesale & Retail" />
 
         {/* IMAGE_SRC Tags */}
-        <link rel="image_src" href="https://www.brilliantmemorycomputers.in/img/bmc-banner-1.webp" />
+        <link rel="image_src" href="https://www.brilliantmemorycomputers.in/office_pc_bundle_ai.png" />
 
         {/* GEO Tags */}
         <meta name="geo.region" content="IN-TN" />
@@ -76,7 +71,7 @@ export default function Home({ banners }: { banners: any[] }) {
         <meta name="geo.position" content="13.0685569;80.2696705" />
         <meta name="ICBM" content="13.0685569, 80.2696705" />
 
-        {/* SCHEMA: Website Schema */}
+        {/* SCHEMA: 1. website Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -87,253 +82,88 @@ export default function Home({ banners }: { banners: any[] }) {
               "url": "https://www.brilliantmemorycomputers.in/",
               "name": "Brilliant Memory Computers",
               "alternateName": "BMC",
-              "description": "Best computer shop in Chennai for new & refurbished laptops, gaming computers and accessories. Shop quality products at affordable prices.",
+              "description": "Brilliant Memory Computers offers laptops, refurbished computers, desktop systems, gaming PCs, custom PC builds and computer accessories in Chennai.",
+              "inLanguage": "en-IN",
               "publisher": {
-                "@id": "https://www.brilliantmemorycomputers.in/#business"
-              },
-              "inLanguage": "en-IN",
-              "potentialAction": {
-                "@type": "SearchAction",
-                "target": {
-                  "@type": "EntryPoint",
-                  "urlTemplate": "https://www.brilliantmemorycomputers.in/shop?search={search_term_string}"
-                },
-                "query-input": {
-                  "@type": "PropertyValueSpecification",
-                  "valueRequired": true,
-                  "valueName": "search_term_string"
-                }
+                "@id": "https://www.brilliantmemorycomputers.in/#localbusiness"
               }
             })
           }}
         />
 
-        {/* SCHEMA: 1. Organization Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              "@id": "https://www.brilliantmemorycomputers.in/#business",
-              "name": "Brilliant Memory Computers",
-              "alternateName": "BMC",
-              "url": "https://www.brilliantmemorycomputers.in/",
-              "logo": {
-                "@type": "ImageObject",
-                "@id": "https://www.brilliantmemorycomputers.in/#logo",
-                "url": "https://www.brilliantmemorycomputers.in/logo.png"
-              },
-              "image": {
-                "@type": "ImageObject",
-                "url": "https://www.brilliantmemorycomputers.in/img/bmc-banner-1.webp"
-              },
-              "description": "Brilliant Memory Computers is a computer and laptop store in Chennai offering brand-new laptops, gaming PCs, custom PC builds, refurbished computers, components and computer accessories.",
-              "telephone": "+91-7788996684",
-              "email": "info@brilliantmemorycomputers.in",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Shop No 2, GF 1/L, Blackers Road Gaiety Palace, Anna Salai",
-                "addressLocality": "Chennai",
-                "addressRegion": "Tamil Nadu",
-                "postalCode": "600002",
-                "addressCountry": "IN"
-              },
-              "contactPoint": {
-                "@type": "ContactPoint",
-                "telephone": "+91-7788996684",
-                "contactType": "customer service",
-                "areaServed": "IN",
-                "availableLanguage": [
-                  "English",
-                  "Tamil"
-                ]
-              },
-              "sameAs": [
-                "https://www.brilliantmemorycomputers.in",
-                "https://www.instagram.com/brilliant_memory_computers",
-                "https://www.youtube.com/@BrilliantMemoryComputers",
-                "https://x.com/bmc_computer",
-                "https://www.facebook.com/brilliantmemorycomputers/",
-                "https://www.linkedin.com/company/bmc-brilliant-memory-computers/"
-              ]
-            })
-          }}
-        />
-
-        {/* SCHEMA: 2. Service Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Service",
-              "@id": "https://www.brilliantmemorycomputers.in/#computer-services",
-              "name": "Computer Sales, Custom PC Builds & IT Hardware Services in Chennai",
-              "url": "https://www.brilliantmemorycomputers.in/",
-              "description": "Brilliant Memory Computers provides laptops, desktop computers, gaming PCs, custom PC builds, refurbished computers, computer components and accessories in Chennai.",
-              "serviceType": [
-                "Laptop Sales",
-                "Desktop Computer Sales",
-                "Gaming PC Builds",
-                "Custom PC Builds",
-                "Refurbished Laptop Sales",
-                "Refurbished Computer Sales",
-                "Computer Components",
-                "Computer Accessories"
-              ],
-              "provider": {
-                "@id": "https://www.brilliantmemorycomputers.in/#business"
-              },
-              "areaServed": {
-                "@type": "City",
-                "name": "Chennai"
-              },
-              "hasOfferCatalog": {
-                "@type": "OfferCatalog",
-                "name": "BMC Computer Products and Services",
-                "itemListElement": [
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Brand-New Laptops and Desktop Computers"
-                    }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Gaming PCs and Gaming Laptops"
-                    }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Custom PC Builds in Chennai"
-                    }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Refurbished Laptops and Computers"
-                    }
-                  },
-                  {
-                    "@type": "Offer",
-                    "itemOffered": {
-                      "@type": "Service",
-                      "name": "Computer Accessories and Peripherals"
-                    }
-                  }
-                ]
-              }
-            })
-          }}
-        />
-
-        {/* SCHEMA: 3. Breadcrumb Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              "@id": "https://www.brilliantmemorycomputers.in/#breadcrumb",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "Home",
-                  "item": "https://www.brilliantmemorycomputers.in/"
-                }
-              ]
-            })
-          }}
-        />
-
-        {/* SCHEMA: 4. WebPage Schema */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "WebPage",
-              "@id": "https://www.brilliantmemorycomputers.in/#webpage",
-              "url": "https://www.brilliantmemorycomputers.in/",
-              "name": "Best Computer Shop in Chennai for Laptops & PCs | BMC",
-              "headline": "The Best Laptop & Computer Shop in Chennai",
-              "description": "Best computer shop in Chennai for new & refurbished laptops, gaming computers and accessories. Shop quality products at affordable prices.",
-              "inLanguage": "en-IN",
-              "isPartOf": {
-                "@id": "https://www.brilliantmemorycomputers.in/#website"
-              },
-              "about": {
-                "@id": "https://www.brilliantmemorycomputers.in/#business"
-              },
-              "mainEntity": {
-                "@id": "https://www.brilliantmemorycomputers.in/#business"
-              },
-              "breadcrumb": {
-                "@id": "https://www.brilliantmemorycomputers.in/#breadcrumb"
-              },
-              "primaryImageOfPage": {
-                "@type": "ImageObject",
-                "@id": "https://www.brilliantmemorycomputers.in/#primaryimage",
-                "url": "https://www.brilliantmemorycomputers.in/img/bmc-banner-1.webp"
-              }
-            })
-          }}
-        />
-
-        {/* SCHEMA: 5. Local Business Schema */}
+        {/* SCHEMA: 2. localbusiness Schema */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ComputerStore",
-              "@id": "https://www.brilliantmemorycomputers.in/#business",
+              "@id": "https://www.brilliantmemorycomputers.in/#localbusiness",
               "name": "Brilliant Memory Computers",
               "alternateName": "BMC",
               "url": "https://www.brilliantmemorycomputers.in/",
-              "description": "Brilliant Memory Computers is a computer shop in Chennai offering laptops, desktop computers, gaming PCs, custom PC builds, refurbished laptops, computer components and accessories.",
-              "image": "https://www.brilliantmemorycomputers.in/img/bmc-banner-1.webp",
-              "logo": "https://www.brilliantmemorycomputers.in/logo.png",
+              "description": "Brilliant Memory Computers is a computer store in Chennai offering new laptops, refurbished computers, desktop systems, gaming PCs, custom PC builds, computer accessories and wholesale computer solutions.",
               "telephone": "+91-7788996684",
               "email": "info@brilliantmemorycomputers.in",
-              "openingHours": "Mo-Sa 09:00am-09:00pm",
+              "image": "https://www.brilliantmemorycomputers.in/office_pc_bundle_ai.png",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "Shop No 2, GF 1/L, Blackers Road Gaiety Palace, Anna Salai",
+                "streetAddress": "Shop No 2, GF 1/L, Blackers Road, Gaiety Palace, Anna Salai",
                 "addressLocality": "Chennai",
                 "addressRegion": "Tamil Nadu",
                 "postalCode": "600002",
                 "addressCountry": "IN"
               },
-              "areaServed": [
-                {
-                  "@type": "City",
-                  "name": "Chennai"
-                },
-                {
-                  "@type": "State",
-                  "name": "Tamil Nadu"
-                }
+              "hasMap": "https://maps.app.goo.gl/4gCptTmaozEGZfHx7",
+              "areaServed": {
+                "@type": "City",
+                "name": "Chennai"
+              },
+              "sameAs": [
+                "https://www.brilliantmemorycomputers.in/",
+                "https://www.instagram.com/brilliant_memory_computers/",
+                "https://www.youtube.com/@BrilliantMemoryComputers",
+                "https://x.com/bmc_computer",
+                "https://www.facebook.com/brilliantmemorycomputers/",
+                "https://www.linkedin.com/company/bmc-brilliant-memory-computers/"
               ],
               "knowsAbout": [
-                "Laptops",
+                "Computer Retail Sales",
+                "Wholesale Computer Supply",
+                "Laptop Sales",
+                "Refurbished Laptops",
                 "Desktop Computers",
                 "Gaming PCs",
                 "Custom PC Builds",
-                "Refurbished Laptops",
-                "Computer Components",
+                "Computer Hardware",
                 "Computer Accessories",
-                "Gaming Accessories",
-                "PC Upgrades"
+                "Bulk Computer Procurement"
               ]
+            })
+          }}
+        />
+
+        {/* SCHEMA: 3. WebPage Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "CollectionPage",
+              "@id": "https://www.brilliantmemorycomputers.in/#webpage",
+              "url": "https://www.brilliantmemorycomputers.in/",
+              "name": "Computer Shop in Chennai | Wholesale & Retail – BMC",
+              "description": "Explore retail and wholesale computer solutions at Brilliant Memory Computers in Chennai, including new laptops, refurbished computers, desktop PCs, gaming systems and custom PC builds.",
+              "isPartOf": {
+                "@id": "https://www.brilliantmemorycomputers.in/#website"
+              },
+              "about": {
+                "@id": "https://www.brilliantmemorycomputers.in/#localbusiness"
+              },
+              "publisher": {
+                "@id": "https://www.brilliantmemorycomputers.in/#localbusiness"
+              },
+              "inLanguage": "en-IN"
             })
           }}
         />
@@ -346,15 +176,16 @@ export default function Home({ banners }: { banners: any[] }) {
       <div className="py-16 bg-gray-50 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto text-center">
           <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6">
-            The Best Laptop & Computer Shop in Chennai
+            Wholesale &amp; Retail Best Computer Shop in Chennai for Laptops, PCs -BMC
           </h1>
-          <p className="text-lg sm:text-xl text-gray-700 leading-relaxed">
-            <span className="block mb-4">
-              Searching for the best computer shop in Chennai? Brilliant Memory Computers is your trusted destination and a long-term computer wholesale shop in Chennai for brand-new laptops, custom-built PCs, refurbished systems and all types of computer accessories. Whether you’re a student, professional, gamer or business owner, we bring you powerful machines at unbeatable prices.
-            </span>
-            {/* At Brilliant Memory Computers, we’re proud to be the best computer shop in Chennai, offering refurbished laptops, gaming laptops, computer accessories and wholesale computer solutions at affordable prices. */}
-
-          </p>
+          <div className="text-lg sm:text-xl text-gray-700 leading-relaxed space-y-4">
+            <p>
+              Choosing a computer requires understanding its intended usage, hardware configuration and budget. Brilliant Memory Computers (BMC) provides retail computer sales, wholesale supply and custom PC assembly for individuals and businesses searching for a computer shop in Chennai. Individuals, students, professionals and businesses can compare available computing solutions according to their requirements.
+            </p>
+            <p>
+              Customers can compare new laptops, office desktops, refurbished systems and custom-built PCs for individual purchases or bulk computer orders, with configurations suited to their requirements and budgets.
+            </p>
+          </div>
 
           <div className="mt-10 flex justify-center">
             <div className="w-32 h-1 bg-blue-600 rounded"></div>
@@ -388,18 +219,61 @@ export default function Home({ banners }: { banners: any[] }) {
           <p className="text-lg sm:text-xl text-gray-700 leading-relaxed">
             Searching for the best computer shop in Chennai? Brilliant Memory Computers is your trusted destination and a long-term computer wholesale shop in Chennai for brand-new laptops, custom-built PCs, refurbished systems and all types of computer accessories. Whether you’re a student, professional, gamer or business owner, we bring you powerful machines at unbeatable prices.
           </p> */}
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-sm hover:shadow-md transition-shadow">
+          <div className="bg-white rounded-3xl p-6 sm:p-10 border border-gray-200/80 shadow-sm text-left">
+            <div className="max-w-3xl mx-auto text-center mb-8">
+              <span className="inline-block px-3.5 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200/70 mb-3">
+                Buyer&apos;s Guide
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3 leading-snug">
+                What to Consider When Choosing the Best Computer Shop in Chennai
+              </h2>
+              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+                Choosing a computer shop Chennai becomes easier when buyers can evaluate new laptops, desktops, refurbished systems and custom configurations based on their workloads and budgets.
+              </p>
+            </div>
 
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 leading-snug">
-              The Best Laptop & Computer Shop in Chennai
+            <div className="border-t border-gray-100 pt-6 mb-4">
+              <p className="text-gray-900 font-semibold text-sm sm:text-base">
+                Our computer shop Chennai sales range covers different requirements:
+              </p>
+            </div>
 
-            </h2>
-            <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
-              Looking for a reliable computer shop in Chennai? Brilliant Memory Computers is an established computer wholesale shop in Chennai, offering brand-new laptops, custom-built PCs, refurbished systems and a wide range of computer accessories.
-            </p>
-            <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
-              Whether you're a student, professional, gamer or business owner, find the right computer solutions at competitive prices, backed by product knowledge and customer support.
-            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-gray-700 text-sm sm:text-base">
+              <div className="p-5 rounded-2xl bg-slate-50/70 border border-gray-200/70 hover:bg-white hover:border-blue-200 hover:shadow-sm transition-all">
+                <p className="leading-relaxed">
+                  <strong className="text-gray-900 block mb-1">Personal computing:</strong>
+                  Laptops and personal computers for students, home users and everyday activities.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-2xl bg-slate-50/70 border border-gray-200/70 hover:bg-white hover:border-blue-200 hover:shadow-sm transition-all">
+                <p className="leading-relaxed">
+                  <strong className="text-gray-900 block mb-1">Professional requirements:</strong>
+                  Business laptops, office desktops and computer systems for workplace productivity.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-2xl bg-slate-50/70 border border-gray-200/70 hover:bg-white hover:border-blue-200 hover:shadow-sm transition-all">
+                <p className="leading-relaxed">
+                  <strong className="text-gray-900 block mb-1">Custom configurations:</strong>
+                  Desktop PC systems assembled according to processing, graphics and application requirements.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-2xl bg-slate-50/70 border border-gray-200/70 hover:bg-white hover:border-blue-200 hover:shadow-sm transition-all">
+                <p className="leading-relaxed">
+                  <strong className="text-gray-900 block mb-1">Budget-based purchases:</strong>
+                  New and refurbished computers across different price ranges.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-2xl bg-slate-50/70 border border-gray-200/70 hover:bg-white hover:border-blue-200 hover:shadow-sm transition-all md:col-span-2">
+                <p className="leading-relaxed">
+                  <strong className="text-gray-900 block mb-1">Bulk procurement:</strong>
+                  Computers and laptops for offices, institutions, educational centres and business teams.
+                </p>
+              </div>
+            </div>
           </div>
           <HomeSeoSection />
         </div>
