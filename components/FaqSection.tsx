@@ -4,6 +4,7 @@ import { HiPlusSm, HiMinusSm } from 'react-icons/hi';
 
 interface FaqItem {
     question: string;
+    schemaQuestion?: string;
     answer: string;
     bullets?: string[];
     closing?: string;
@@ -12,23 +13,27 @@ interface FaqItem {
 
 const faqs: FaqItem[] = [
     {
-        question: 'Where is Brilliant Memory Computers located in Chennai?',
+        question: 'Where is the Chennai computer shop(BMC) located?',
+        schemaQuestion: 'Where is the Chennai computer shop (BMC) located?',
         answer: 'Brilliant Memory Computers (BMC) is located at Shop No 2, GF 1/L, Blackers Road, Gaiety Palace, Anna Salai, Chennai – 600002, Tamil Nadu, India. The store is near Casino Theatre and next to Ola Electric Store, making it a convenient location for customers looking for computers, laptops and accessories in Chennai.',
     },
     {
-        question: 'Which is a reliable computer and laptop shop near Casino Theatre, Chennai?',
+        question: 'Which is a reliable laptop & pc shop near me in Chennai?',
+        schemaQuestion: 'Which is a reliable laptop and PC shop near me in Chennai?',
         answer: 'Brilliant Memory Computers is a computer and laptop store located at Gaiety Palace, Blackers Road, Anna Salai, near Casino Theatre. BMC offers brand-new laptops, refurbished computers, gaming PCs, custom-built desktops and computer accessories.',
     },
     {
-        question: 'Where can I buy new and refurbished laptops in Chennai?',
+        question: 'Where can I buy new & refurbished laptops in Chennai?',
+        schemaQuestion: 'Where can I buy new and refurbished laptops in Chennai?',
         answer: 'Brilliant Memory Computers offers brand-new and quality-checked refurbished laptops for students, professionals, businesses and everyday users. Customers can explore different laptop options based on their requirements and budget at its Anna Salai store.',
     },
     {
-        question: 'Where can I get a custom gaming PC build in Chennai?',
+        question: 'Can I get a custom gaming PC assembled at a nearby computer shop?',
         answer: 'Brilliant Memory Computers provides custom gaming PC builds in Chennai with configurations based on gaming preferences, performance requirements and budget. Customers can also get guidance on processors, graphics cards, RAM, storage and other PC components.',
     },
     {
-        question: 'Where can I find a computer and laptop wholesale dealer in Chennai?',
+        question: 'Where can I find wholesale computer & laptop dealers in Chennai?',
+        schemaQuestion: 'Where can I find wholesale computer and laptop dealers in Chennai?',
         answer: 'Brilliant Memory Computers offers computer and laptop wholesale solutions for individual and business requirements. Its product range includes laptops, desktop computers, refurbished systems, PC components and computer accessories.',
     },
     {
@@ -49,7 +54,7 @@ export default function FaqSection() {
         '@type': 'FAQPage',
         mainEntity: faqs.map((faq) => ({
             '@type': 'Question',
-            name: faq.question,
+            name: faq.schemaQuestion || faq.question,
             acceptedAnswer: {
                 '@type': 'Answer',
                 text: faq.answer,
@@ -80,9 +85,8 @@ export default function FaqSection() {
                         return (
                             <div
                                 key={index}
-                                className={`border rounded-xl p-5 shadow-sm transition-colors duration-300 ${
-                                    isOpen ? 'border-blue-700 bg-slate-50' : 'border-gray-200 bg-white hover:border-blue-200'
-                                }`}
+                                className={`border rounded-xl p-5 shadow-sm transition-colors duration-300 ${isOpen ? 'border-blue-700 bg-slate-50' : 'border-gray-200 bg-white hover:border-blue-200'
+                                    }`}
                             >
                                 <button
                                     onClick={() => toggle(index)}
@@ -90,16 +94,14 @@ export default function FaqSection() {
                                     aria-expanded={isOpen}
                                 >
                                     <h5
-                                        className={`text-lg font-semibold transition-colors duration-300 ${
-                                            isOpen ? 'text-blue-700' : 'text-gray-900'
-                                        }`}
+                                        className={`text-lg font-semibold transition-colors duration-300 ${isOpen ? 'text-blue-700' : 'text-gray-900'
+                                            }`}
                                     >
                                         {faq.question}
                                     </h5>
                                     <span
-                                        className={`shrink-0 transition-transform duration-300 ${
-                                            isOpen ? 'rotate-180 text-blue-700' : 'rotate-0 text-gray-700'
-                                        }`}
+                                        className={`shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180 text-blue-700' : 'rotate-0 text-gray-700'
+                                            }`}
                                     >
                                         {isOpen ? (
                                             <HiMinusSm className="text-2xl" />
@@ -109,9 +111,8 @@ export default function FaqSection() {
                                     </span>
                                 </button>
                                 <div
-                                    className={`grid transition-all duration-300 ease-in-out ${
-                                        isOpen ? 'grid-rows-[1fr] opacity-100 mt-3' : 'grid-rows-[0fr] opacity-0 mt-0'
-                                    }`}
+                                    className={`grid transition-all duration-300 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100 mt-3' : 'grid-rows-[0fr] opacity-0 mt-0'
+                                        }`}
                                 >
                                     <div className="overflow-hidden">
                                         {faq.bullets ? (

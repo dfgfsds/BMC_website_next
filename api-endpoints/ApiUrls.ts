@@ -1,5 +1,5 @@
 export const baseUrl = 'https://ecomapi.ftdigitalsolutions.org'; // LIVE LINK
-//export const baseUrl = 'https://test-ecomapi.ftdigitalsolutions.org'; // TEST LINK
+// const baseUrl = 'https://test-ecomapi.ftdigitalsolutions.org'; // TEST LINK
 // export const baseUrl = 'https://api-test.justvy.com'; // NEW DB LIN// const baseUrl ='http://82.29.161.36'
 
 const cartCreate = `${baseUrl}/api/carts/`;
